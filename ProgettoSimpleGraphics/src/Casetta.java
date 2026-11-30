@@ -24,5 +24,12 @@ public class Casetta {
         c3.setColor(Color.BLUE);
         c3.fill();
 
+        // Finestra destra
+        Rectangle z4 = new Rectangle(335, 300, 45, 45);
+        z4.setColor(Color.BLUE);
+        z4.fill();
+
+        // Porta
+
         }
 }
