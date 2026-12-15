@@ -25,11 +25,13 @@ public class Casetta {
         c3.fill();
 
         // Finestra destra
-        Rectangle z4 = new Rectangle(335, 300, 45, 45);
-        z4.setColor(Color.BLUE);
-        z4.fill();
+        Rectangle d4 = new Rectangle(335, 300, 45, 45);
+        d4.setColor(Color.BLUE);
+        d4.fill();
 
-        // Porta
-
-        }
+        //porta
+        Rectangle f7 = new Rectangle(263, 350, 70, 115);
+        f7.setColor(new Color(224,120,57));
+        f7.fill();
+    }
 }
