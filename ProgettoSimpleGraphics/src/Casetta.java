@@ -1,5 +1,6 @@
 import graphics.Color;
 import graphics.Ellipse;
+import graphics.Line;
 import graphics.Rectangle;
 
 public class Casetta {
@@ -29,9 +30,34 @@ public class Casetta {
         d4.setColor(Color.BLUE);
         d4.fill();
 
-        //porta
-        Rectangle f7 = new Rectangle(263, 350, 70, 115);
-        f7.setColor(new Color(224,120,57));
-        f7.fill();
+        // porta
+        Rectangle f5 = new Rectangle(263, 350, 70, 115);
+        f5.setColor(new Color(224,120,57));
+        f5.fill();
+
+        //tetto
+        Line l1 = new Line(155,270,300,120);
+        l1.setColor(Color.BLACK);
+        l1.draw();
+
+        Line l2 = new Line(160,267,440,267);
+        l2.setColor(Color.BLACK);
+        l2.draw();
+
+        Line l3 = new Line(300,120,440,270);
+        l3.setColor(Color.BLACK);
+        l3.draw();
+
+        Rectangle x7 = new Rectangle(0,450, 600, 100);
+        x7.setColor(Color.GREEN);
+        x7.fill();
+
+        Line l4 = new Line(220,322,260,322);
+        l4.setColor(Color.BLACK);
+        l4.draw();
+
+        Line l5 = new Line(245,320,245,345);
+        l5.setColor(Color.BLACK);
+        l5.draw();
     }
 }
